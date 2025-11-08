@@ -1,9 +1,9 @@
 QueueCTL – CLI-Based Background Job Queue System
 
-Author: Yannakula Harshith
-GitHub Repository: https://github.com/harshayannakula/queuectl-project
+Author: Moturi Nitheesh Kumar
+GitHub Repository: https://github.com/Nitishm45/queuectl-project
 
-Demo Video: (https://drive.google.com/file/d/1tzc2JZ5Vu0ljiLcYPP7hy97K8Az4KPMd/view?usp=sharing)
+Demo Video: (https://drive.google.com/file/d/1OBFu-7VUM_dd_BJrdcQ3Z4m1hkOStZc7/view?usp=sharing 
 
 
 Objective<br>
@@ -45,7 +45,7 @@ Tech Stack<br>
 #1. Clone & Setup Virtual Environment
 <br>
 
-    git clone https://github.com/harshayannakula/queuectl-project.git 
+    git clone https://github.com/Nitishm45/queuectl-project.git
     cd queuectl-project
     python3 -m venv .venv
     source .venv/bin/activate      # (use .venv\Scripts\activate on Windows)
